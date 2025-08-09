@@ -15,12 +15,13 @@ margin: 10px;
 .hamburger-menu{
 width: 20px;
 height: 20px;
+margin-left: 10px;
 }
 
 .youtube{
-  width: 80px;
+  width: 75px;
 object-fit: contain;
-margin-left: 10px;
+margin-left: 15px;
 }
 .middle-section{
   display: flex;
@@ -31,25 +32,45 @@ margin: 10px;
 }
 
 .search-input{
+  border: 1px solid var(--bg-color);
+  padding: 0 20px;
+  border-radius: 40px;
+  margin-top: 5px;
+  width: 400px;
+  box-shadow: inset 1px 0 2px rgba(0, 0, 0, 0.15);
+}
 
+.search-input::placeholder{
+  font-size: 0.8rem;
 }
 
 .search-icon-container{
-
+background-color: var(--bg-color);
+padding: 3px 13px;
+border-top-right-radius: 20px;
+border-bottom-right-radius: 20px;
+margin-left: -45px;
+margin-top: 5px;
+border-left: 1px solid rgb(177, 177, 177);
 }
 
 .search-icon{
-width: 30px;
-height: 30px;
+width: 20px;
+height: 20px;
 }
 
 .voice-search-container{
+background-color: var(--bg-color);
+border-radius: 50%;
+padding: 4px;
+margin-left: 10px;
+margin-top: 5px;
 
 }
 
 .voice-search-icon{
-width: 30px;
-height: 30px;
+width: 20px;
+height: 20px;
 }
 .right-section{
 display: flex;
@@ -59,21 +80,31 @@ margin: 10px;
 }
 
 .create-container{
-
+background-color: var(--bg-color);
+border-radius: 20px;
+height: 25px;
+width: 65px;
+margin-right: 10px;
 }
 
 .create{
-
+font-size: 0.7rem;
+margin-left: 10px;
+margin-top: 6px;
 }
 
 .notification-icon{
-width: 25px;
-height: 25px;
+width: 20px;
+height: 20px;
+margin-right: 10px;
+margin-top: 3px;
 }
 
 .profile-picture{
-  width: 30px;
-  height: 30px;
+  width: 25px;
+  height: 25px;
   object-fit: cover;
   border-radius: 50%;
+  margin-right: 16px;
+  
 }
