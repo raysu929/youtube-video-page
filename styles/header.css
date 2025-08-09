@@ -1,0 +1,79 @@
+.header{
+display: flex;
+position: fixed;
+height: 40px;
+width: 100%;
+justify-content: space-between;
+}
+
+.left-section{
+  display: flex;
+justify-content: flex-start;
+margin: 10px;
+}
+
+.hamburger-menu{
+width: 20px;
+height: 20px;
+}
+
+.youtube{
+  width: 80px;
+object-fit: contain;
+margin-left: 10px;
+}
+.middle-section{
+  display: flex;
+justify-content: center;
+align-items: center;
+margin: 10px;
+
+}
+
+.search-input{
+
+}
+
+.search-icon-container{
+
+}
+
+.search-icon{
+width: 30px;
+height: 30px;
+}
+
+.voice-search-container{
+
+}
+
+.voice-search-icon{
+width: 30px;
+height: 30px;
+}
+.right-section{
+display: flex;
+justify-content: flex-end;
+margin: 10px;
+
+}
+
+.create-container{
+
+}
+
+.create{
+
+}
+
+.notification-icon{
+width: 25px;
+height: 25px;
+}
+
+.profile-picture{
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 50%;
+}
