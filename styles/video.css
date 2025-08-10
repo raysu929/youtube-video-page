@@ -45,7 +45,7 @@ font-size: 0.6rem;
 }
 
 .right-section-container{
- margin-left: 26vw;
+ margin-left: 29vw;
 }
 
 .gray-button,
@@ -55,7 +55,6 @@ border-radius: 20px;
 font-size: 0.7rem;
 font-weight: 500;
 border: none;
-padding: 5px 14px;
 cursor: pointer;
 transition: background-color 0.3s;
 }
@@ -63,6 +62,8 @@ transition: background-color 0.3s;
 .gray-button{
 background-color: var(--bg-color);
 height: 34px;
+padding: 5px 14px;
+
 }
 
 .more:hover,
@@ -73,10 +74,11 @@ height: 34px;
 .subscribe-button{
   background-color: black;
   color: white;
+  padding: 5px 14px;
   transition: opacity 0.3s;
 }
 .subscribe-button:hover{
-  opacity: 0.9;
+  opacity: 0.8;
 }
 
 .join-button{
@@ -85,14 +87,23 @@ height: 34px;
 }
 .more{
   transform: rotate(90deg);
+  margin-left: -10px;
+  border-radius: 50%;
+}
+
+.more-container{
+  margin-top: 8px;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
 }
 
 .text{
-  padding-right: 10px;
+  padding-right: 4px;
 }
 
 .material-icons{
- font-size: 1rem;
+ font-size: 0.9rem;
  padding: 4px;
  cursor: pointer
 }
