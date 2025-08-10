@@ -1,0 +1,19 @@
+.video-container{
+ position: relative;
+ top: 60px;
+ left: 50px;
+}
+
+.thumbnail{
+  object-fit: contain;
+  width: 74vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.video-caption{
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}

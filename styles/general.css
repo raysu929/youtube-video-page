@@ -10,6 +10,7 @@ body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   font-family: Roboto, Arial;
+  height: 1000vh;
 }
 
 img, picture, video, canvas, svg {
@@ -38,4 +39,6 @@ h1, h2, h3, h4, h5, h6 {
 
 :root{
   --bg-color: rgb(244, 241, 240);
+  --hover-bg-color: rgb(220, 218, 218);
+
 }
