@@ -17,3 +17,87 @@
   margin-top: 8px;
   margin-bottom: 8px;
 }
+
+.video-profile-container{
+display: flex;
+margin-top: 70px;
+margin-left: 40px;
+}
+
+.profile-picture{
+width: 30px;
+height: 30px;
+border-radius: 50%;
+}
+
+.name-sub-container{
+  margin-right:  10px;
+}
+
+.profile-name{
+font-size: 0.8rem;
+font-weight: 500;
+}
+
+.subscribers{
+color: grey;
+font-size: 0.6rem;
+}
+
+.right-section-container{
+ margin-left: 26vw;
+}
+
+.gray-button,
+.subscribe-button{
+height: 30px;
+border-radius: 20px;
+font-size: 0.7rem;
+font-weight: 500;
+border: none;
+padding: 5px 14px;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+
+.gray-button{
+background-color: var(--bg-color);
+height: 34px;
+}
+
+.more:hover,
+.gray-button:hover{
+  background-color: var(--hover-bg-color);
+}
+
+.subscribe-button{
+  background-color: black;
+  color: white;
+  transition: opacity 0.3s;
+}
+.subscribe-button:hover{
+  opacity: 0.9;
+}
+
+.join-button{
+  margin-right: 5px;
+  height: 30px;
+}
+.more{
+  transform: rotate(90deg);
+}
+
+.text{
+  padding-right: 10px;
+}
+
+.material-icons{
+ font-size: 1rem;
+ padding: 4px;
+ cursor: pointer
+}
+
+.million{
+  border-right: 1px solid rgb(182, 181, 181);
+}
+
