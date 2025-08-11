@@ -113,3 +113,32 @@ padding: 5px 14px;
   border-right: 1px solid rgb(182, 181, 181);
 }
 
+.video-description-container{
+  background-color: var(--bg-color);
+  border-radius: 10px;
+  font-size: 0.8rem;
+  width: 74vw;
+  height: 88px;
+  margin-left: 50px;
+  margin-top: 10px;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 5px;
+}
+
+.video-view-count{
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+.prime-video{
+  margin-top: 20px;
+  font-size: 0.7rem;
+}
+.video-link{
+text-decoration: none;
+color: rgb(2, 85, 181);
+}
+.video-more{
+  font-weight: 500;
+  cursor: pointer
+}
