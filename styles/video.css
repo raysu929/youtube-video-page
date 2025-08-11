@@ -46,7 +46,7 @@ font-size: 0.6rem;
 }
 
 .right-section-container{
- margin-left: 29vw;
+ margin-left: 23vw;
 }
 
 .gray-button,
@@ -136,7 +136,7 @@ padding: 5px 14px;
 }
 .video-link{
 text-decoration: none;
-color: rgb(2, 85, 181);
+color: var(--color);
 }
 .video-more{
   font-weight: 500;
@@ -222,14 +222,14 @@ margin-top: 10px;
   font-size: 0.8rem;
 }
 .thumb-up{
-  color: rgb(2, 107, 213);
+  color: var(--color);
 }
 .thumb{
 color: rgb(168, 164, 164);
 }
 
 .comment-replies{
-  color: rgb(0, 136, 255);
+  color:var(--color);
   font-size: 0.7rem;
 }
 
