@@ -1,0 +1,43 @@
+.right-section-sidebar{
+  display: flex;
+}
+
+.sidebar{
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  padding-right: 100px;
+  width: 26vw;
+  height: 1800px;
+   margin-top: 60px;
+  margin-left: 15px;
+  margin-right: 12px;
+}
+
+.text-container{
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.thumbnail-small{
+  min-width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.caption{
+font-weight: 500;
+font-size: 0.7rem;
+}
+.name{
+  color: gray;
+  font-size: 0.5rem;
+  margin-top: 5px;
+}
+
+.sidebar-more{
+  display: flex;
+  justify-content: space-between;
+  width: 160px;
+}
