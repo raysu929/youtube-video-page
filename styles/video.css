@@ -106,7 +106,7 @@ padding: 5px 14px;
 .material-icons{
  font-size: 0.9rem;
  padding: 4px;
- cursor: pointer
+ cursor: pointer;
 }
 
 .million{
@@ -181,4 +181,67 @@ margin-top: 10px;
 
 .comment-input::placeholder{
   font-size: 0.8rem;
+}
+
+.comments-container{
+  margin-top: 20px;
+  display: flex;
+  margin-left: 42px;
+}
+.pin{
+  font-size: 0.6rem;
+}
+.pinned,
+.like-count{
+  font-size: 0.5rem;
+  color: gray;
+}
+.comment-year{
+  display: flex;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.mrbeast{
+  background-color: black;
+  color: white;
+  font-size: 0.7rem;
+  border-radius: 4px;
+  width: 58px;
+  padding-right: 2px;
+  padding-left: 2px;
+}
+
+.comment-date{
+  font-size: 0.4rem;
+  margin-left: 5px;
+  margin-top: 5px;
+  color: gray;
+}
+
+.comment{
+  font-size: 0.8rem;
+}
+.thumb-up{
+  color: rgb(2, 107, 213);
+}
+.thumb{
+color: rgb(168, 164, 164);
+}
+
+.comment-replies{
+  color: rgb(0, 136, 255);
+  font-size: 0.7rem;
+}
+
+.expand{
+  font-size: 1.2rem;
+}
+
+.commenter{
+font-size: 0.7rem;
+}
+
+.reply{
+font-weight: 500;
+font-size: 0.6rem
 }
