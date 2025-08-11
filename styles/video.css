@@ -142,3 +142,43 @@ color: rgb(2, 85, 181);
   font-weight: 500;
   cursor: pointer
 }
+
+.video-comments{
+    margin-left: 50px;
+margin-top: 10px;
+
+}
+.comment-count{
+  font-weight: bold;
+}
+
+.sort-comments{
+  font-size: 0.7rem;
+  font-weight: normal;
+  margin-left: 20px;
+}
+.sort{
+  font-size: 1.1rem;
+}
+
+
+.profile-comment-input{
+  display: flex;
+  margin-left: 42px;
+  margin-top: 20px;
+}
+
+.comment-input{
+    width: 72vw;
+   border: 1px solid white;
+   outline: none;
+   border-bottom: 1px solid rgb(190, 187, 187);
+}
+
+.comment-input:focus{
+  border: 1px solid white;
+}
+
+.comment-input::placeholder{
+  font-size: 0.8rem;
+}
