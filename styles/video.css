@@ -260,4 +260,8 @@ font-size: 0.6rem
 .search-input{
   margin-left: 20px;
 }
+
+.disclaimer{
+  min-width: 80vw;
+}
 }
