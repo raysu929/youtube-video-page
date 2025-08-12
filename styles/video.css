@@ -245,3 +245,19 @@ font-size: 0.7rem;
 font-weight: 500;
 font-size: 0.6rem
 }
+
+
+@media (max-width: 768px) {
+  .video-container {
+    width: 95vw;
+  }
+  .header-picture,
+  .create-container,
+  .notification-icon,
+  .right-section-container{
+    display:none;
+  }
+.search-input{
+  margin-left: 20px;
+}
+}
